@@ -1,0 +1,21 @@
+{
+  "characters": {
+    "meera": {
+      "age": "late 20s",
+      "face": "oval face, sharp jawline, small mole above left lip",
+      "hair": "long black hair in a loose side braid",
+      "costume": "faded indigo cotton kurta, silver jhumkas",
+      "movement": "deliberate, hesitant, touches her braid when anxious"
+    }
+  },
+  "world": {
+    "era": "present day",
+    "location": "small hill town, old wooden house full of half-packed boxes",
+    "palette": "muted blues, warm lamp light, overcast skies"
+  },
+  "style": {
+    "camera": "mostly static, intimate close-ups",
+    "lighting": "warm practical lamp at night, soft dawn light",
+    "look": "35mm film grain, shallow depth of field, 9:16 vertical"
+  }
+}
